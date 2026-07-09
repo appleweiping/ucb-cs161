@@ -1,0 +1,21 @@
+================================================================
+CS161 homework quantitative checks
+================================================================
+[DH] 1536-bit group; Alice and Bob derive equal shared secret: True
+[DH] eavesdropper has (A,B) but recovering g^ab needs a discrete log (hard). shared secret has 1533 bits
+[MODES] 8 identical plaintext blocks -> ECB distinct ciphertext blocks: 2 (leaks equality!), CBC distinct: 9
+[OTP] c1 XOR c2 == p1 XOR p2 (key cancels): True
+[BIRTHDAY] 32-bit truncated hash: collision after 47250 draws; theory ~82137 (ratio 0.58, within a small factor)
+[TCP]            1 spoofed pkts -> P(correct 32-bit seq) = 2.33e-10
+[TCP]    1,000,000 spoofed pkts -> P(correct 32-bit seq) = 2.33e-04
+[TCP]  100,000,000 spoofed pkts -> P(correct 32-bit seq) = 2.33e-02
+[TCP] => off-path blind injection is infeasible with random ISNs; on-path (sees the seq) trivially injects.
+
+----------------------------------------------------------------
+  [PASS] diffie-hellman agreement
+  [PASS] ECB leaks / CBC hides block structure
+  [PASS] OTP key-reuse leaks plaintext XOR
+  [PASS] birthday bound ~2^(n/2)
+  [PASS] TCP ISN guessing infeasible
+
+[ALL PASS] homework checks verified
