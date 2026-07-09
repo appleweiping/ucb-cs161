@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+.venv-ml/
+.venv-pwn/
+
+# Compiled lab targets (rebuilt by run_all.sh in the WSL sandbox)
+project1-memory-safety/vuln1_auth
+project1-memory-safety/vuln2_ret2win
+project1-memory-safety/vuln3_shellcode
+project1-memory-safety/vuln4_ret2libc
+*.o
+*.out
+a.out
+flag.txt
+
+# Local DBs / build dirs
+*.sqlite
+*.db
+cs161_p1_build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

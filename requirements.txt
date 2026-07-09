@@ -1,0 +1,8 @@
+# Project 2 (crypto) and Project 3 (web) Python deps.
+# Reuse the shared csdiy venv, which already has these:
+#   D:\Project\_csdiy\.venv-ml\Scripts\python.exe
+# Project 1 (memory safety) needs no Python packages — only a WSL gcc-multilib toolchain.
+pycryptodome>=3.20      # raw AES block for crypto161.aes_modes (modes built by hand)
+Flask>=3.0              # project3 lab web app (pulls in markupsafe, used for escaping)
+requests>=2.31          # project3 exploit client
+pytest>=8.0             # project2 test suite
