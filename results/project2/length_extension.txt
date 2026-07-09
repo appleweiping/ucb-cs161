@@ -1,0 +1,7 @@
+captured message : b'user=guest;role=viewer'
+captured tag     : 49d85a8fafad0a63a629341d172d2dc1029bd0b56f0fabcf9a015f8162f3052c
+guest is admin?  : False
+forged key_len   : 16
+forged message   : b'user=guest;role=viewer\x80\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x010;admin=true'
+forged tag       : 106ef39a95f869ac7e9f59a4ff45643cfefe7d86e9464760302a1b1829e2e4c3
+server accepted forged admin token (no key knowledge): True

@@ -1,0 +1,4 @@
+secret bytes         : 84
+oracle queries used  : 12754
+recovered == secret  : True
+recovered plaintext  : b'CS161 padding-oracle secret: the key is never needed. flag{cbc_is_not_authenticated}'

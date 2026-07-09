@@ -1,0 +1,5 @@
+=== RSA attacks on textbook (unpadded) RSA ===
+[1] Hastad e=3 broadcast   -> recovered b'flag{rsa_e3_broadcast_is_broken}'
+[2] Common-modulus attack  -> recovered b'flag{common_modulus_leaks_plaintext}'
+[3] Signature forgery      -> forged valid sig for m=6 (s=0x315939461c8a1869...) and blind-forged an arbitrary message
+[PASS] all three textbook-RSA attacks succeeded without the private key/factoring
