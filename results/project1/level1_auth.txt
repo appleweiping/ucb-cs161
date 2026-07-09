@@ -1,0 +1,7 @@
+Enter password: [+] Access granted. Welcome, administrator.
+[+] Secret flag: flag{cs161-memory-safety-pwned}
+
+[*] overflow of buffer+1 bytes flipped `authenticated`
+
+[PASS] Level 1: authentication bypassed via adjacent-variable overwrite
+exit_status=0

